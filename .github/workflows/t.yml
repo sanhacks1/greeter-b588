@@ -1,4 +1,4 @@
-name: control-own-comment
+name: edit-owner-comment
 on:
   push:
     branches: [main]
