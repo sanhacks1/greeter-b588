@@ -1,0 +1,11 @@
+name: control-own-comment
+on:
+  push:
+    branches: [main]
+permissions:
+  pull-requests: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sanhacks3/pr-tidy-b588@main
